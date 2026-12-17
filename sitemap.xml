@@ -1,1 +1,27 @@
-<?xml version="1.0" encoding="UTF-8"?> <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"> <url> <loc>https://josephbchoi.github.io/news/announcement_1/</loc> <lastmod>2015-10-22T19:59:00+00:00</lastmod> </url> <url> <loc>https://josephbchoi.github.io/blog/2024/topic-lists/</loc> <lastmod>2024-03-30T12:46:00+00:00</lastmod> </url> <url> <loc>https://josephbchoi.github.io/</loc> </url> <url> <loc>https://josephbchoi.github.io/cv/</loc> </url> <url> <loc>https://josephbchoi.github.io/news/</loc> </url> <url> <loc>https://josephbchoi.github.io/publications/</loc> </url> <url> <loc>https://josephbchoi.github.io/blog/tag/formatting/</loc> </url> <url> <loc>https://josephbchoi.github.io/blog/tag/links/</loc> </url> <url> <loc>https://josephbchoi.github.io/blog/category/sample-posts/</loc> </url> <url> <loc>https://josephbchoi.github.io/blog/2024/</loc> </url> <url> <loc>https://josephbchoi.github.io/blog/</loc> </url> </urlset>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://josephbchoi.github.io/about/</loc></url>
+<url><loc>https://josephbchoi.github.io/cv/</loc></url>
+<url><loc>https://josephbchoi.github.io/</loc></url>
+<url><loc>https://josephbchoi.github.io/practice/</loc></url>
+<url><loc>https://josephbchoi.github.io/projects/attention-transport/</loc></url>
+<url><loc>https://josephbchoi.github.io/projects/federated-learning/</loc></url>
+<url><loc>https://josephbchoi.github.io/projects/fets-benchmark/</loc></url>
+<url><loc>https://josephbchoi.github.io/projects/flow-reconstruction/</loc></url>
+<url><loc>https://josephbchoi.github.io/projects/graph-transport/</loc></url>
+<url><loc>https://josephbchoi.github.io/projects/intellisee/</loc></url>
+<url><loc>https://josephbchoi.github.io/projects/kns/</loc></url>
+<url><loc>https://josephbchoi.github.io/projects/latent-dynamics/</loc></url>
+<url><loc>https://josephbchoi.github.io/projects/mantis-grading/</loc></url>
+<url><loc>https://josephbchoi.github.io/projects/materials-by-design/</loc></url>
+<url><loc>https://josephbchoi.github.io/projects/materiq/</loc></url>
+<url><loc>https://josephbchoi.github.io/projects/multiresolution-flows/</loc></url>
+<url><loc>https://josephbchoi.github.io/projects/multiscale-mechanics/</loc></url>
+<url><loc>https://josephbchoi.github.io/projects/nads-net/</loc></url>
+<url><loc>https://josephbchoi.github.io/projects/physics-aware-recurrence/</loc></url>
+<url><loc>https://josephbchoi.github.io/projects/robot-dynamics/</loc></url>
+<url><loc>https://josephbchoi.github.io/projects/robot-motion-planning/</loc></url>
+<url><loc>https://josephbchoi.github.io/publications/</loc></url>
+<url><loc>https://josephbchoi.github.io/research/</loc></url>
+<url><loc>https://josephbchoi.github.io/service/</loc></url>
+</urlset>
